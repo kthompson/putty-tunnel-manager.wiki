@@ -10,7 +10,7 @@ The advantages are thus:
 * More secure authentication
 
 # Getting started
-1. Download Pageant (pageant.exe) and PuTTYgen (puttygen.exe) from here and place it in some directory (can be the same directory as where PuTTY Tunnel Manager resides).
+1. Download Pageant (pageant.exe) and PuTTYgen (puttygen.exe) from [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) and place it in some directory (can be the same directory as where PuTTY Tunnel Manager resides).
 1. I assume you have PuTTY, if not, get it as well
 
 # Creating a public and private key
